@@ -1,3 +1,6 @@
-# DocuChat - PDF Q&A Assistant
-Upload any PDF -> Ask questions -> Answers only from PDF.
-Built with Streamlit, OpenAI Embeddings, Cosine Similarity, GPT-4o-mini.
+1  # DocuChat - PDF Q&A Assistant
+2  
+3  🚀 Live Demo: https://docuchat-riswan.streamlit.app/
+4  
+5  Upload any PDF -> Ask questions -> Answers only from PDF.
+6  Built with Streamlit, OpenAI Embeddings, Cosine Similarity, GPT-4o-mini.
